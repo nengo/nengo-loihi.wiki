@@ -31,6 +31,10 @@ Each PR has one author. A PR can have zero or more collaborators (though having 
 5. Author and collaborator sync up. In most cases, this should be done through a high-bandwidth medium like a video call or in-person meeting.
 6. Author and collaborator decide how to proceed, continue working on the project together while maintaining tight communication.
 7. Once author and collaborator believe the PR is complete, they add a comment to the PR stating what has been done and anything reviewers should know, then remove the "ready for collaboration" label and add the "ready for review" label.
+    1. If the author and collaborator think that a certain person would be a good reviewer, they request a review from that person when they add the "ready for review" label.
+    2. If not, anyone is free to request a review from themselves to explicitly volunteer to act as the reviewer.
+    3. If a reviewer has not been identified within a reasonable amount of time, lead will choose a reviewer.
+    4. If the chosen reviewer is not available or not confident they can be a good reviewer, they choose someone else to act as the reviewer.
 8. Reviewer looks over the PR, makes comments and suggestions with Github's inline code comments.<sup>2</sup>
 9. If reviewer thinks there is significant work to be done, the PR is re-labeled as "ready for collaboration." If the reviewer is able, they can at this point become a collaborator and implement their own suggestions. In either case, collaborators should go back to step 6.
 10. Once reviewer is satisfied, they give the PR an "Approved" review through the Github code review interface and remove the "ready for review" label.
